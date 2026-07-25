@@ -1,0 +1,29 @@
+{
+  "id": "story1",
+  "title": "迷雾旅馆（示例）",
+  "start_node": "start",
+  "nodes": {
+    "start": {
+      "text": "你在一间雾气缭绕的旅馆大堂醒来，前台空无一人。门口有两条路。\\n\\n你要做什么？",
+      "choices": [
+        { "text": "走向楼梯", "to": "stairs", "price_cents": 0 },
+        { "text": "打开旁边的门（付费：购买钥匙 1 元）", "to": "locked_room", "price_cents": 100 }
+      ]
+    },
+    "stairs": {
+      "text": "楼梯向上，光线昏暗。你听到一阵低语。",
+      "choices": [
+        { "text": "跟随低语", "to": "follow_whisper", "price_cents": 0 },
+        { "text": "回到大堂", "to": "start", "price_cents": 0 }
+      ]
+    },
+    "follow_whisper": {
+      "text": "你走进一间宴会厅，里面空无一人，但桌上有一张纸条：'真相在镜子后'。游戏结束（示例结局）。",
+      "choices": []
+    },
+    "locked_room": {
+      "text": "你打开了那扇门，发现了一个古老的镜子，镜中映出另一个世界。你获得了秘密称号！",
+      "choices": []
+    }
+  }
+}
